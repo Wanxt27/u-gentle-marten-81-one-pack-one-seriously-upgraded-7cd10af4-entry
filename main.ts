@@ -2,23 +2,23 @@ import { createHash } from "node:crypto";
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const recipe = `One Pack, One Seriously Upgraded Bowl — instant noodles, rebuilt.
+const recipe = `One Pack, One Seriously Upgraded Bowl
 
-Broth boost: 500 ml water, the pack's seasoning, 1 tbsp soy sauce, 1 tsp sesame oil, 1 tsp chilli crisp, 1 grated garlic clove and a pinch of sugar. Stir the seasoning in off the heat so it stays bright, not bitter.
+Broth: 500 ml water, pack seasoning, 1 tbsp soy, 1 tsp sesame oil, 1 tsp chilli crisp, 1 grated garlic clove, pinch of sugar. Stir in off the heat — bright, not bitter.
 
-Protein: 80 g thin-sliced chicken thigh or 6 prawns. Poach 3 minutes in the simmering broth until just cooked, then lift out.
+Protein: 80 g thin-sliced chicken thigh or 6 prawns; poach 3 min in the broth, lift out.
 
-Vegetables: 1 spring onion, sliced, a handful of spinach and 4 sliced mushrooms. Mushrooms go in with the noodles; spinach and spring onion join 30 seconds before serving.
+Veg: 4 sliced mushrooms with the noodles; 1 sliced spring onion and a handful of spinach, last 30 sec.
 
-Egg: soft-boil 6.5 minutes, chill in cold water, halve. Or crack one straight into the broth for the last 2 minutes and let it poach.
+Egg: soft-boil 6.5 min, chill, halve — or crack one in for the final 2 min.
 
-Noodles: boil the pack 2 minutes in 500 ml water, drain, then finish 1 minute in the boosted broth so the noodles drink the flavour instead of going soggy.
+Noodles: boil the pack 2 min in 500 ml water, drain, finish 1 min in the boosted broth so they drink the flavour.
 
-Toppings: toasted sesame seeds, chilli oil and a squeeze of lime.
+Toppings: toasted sesame, chilli oil, lime wedge.
 
-Variations: 1) Spicy miso — swap the soy for 1 tbsp miso, add sweetcorn and a knob of butter. 2) Herby lime — skip the chilli crisp, add basil, coriander and extra lime.
+Variations: 1) Spicy miso — swap soy for 1 tbsp miso, add corn and butter. 2) Herby lime — skip chilli crisp, add basil, coriander, extra lime.
 
-Tips: 1) Never boil the noodles in the final broth — cook separately, finish briefly. 2) Salt last — taste after the toppings, the seasoning is already salty. 3) Serve at once — noodles keep drinking broth and turn soft within minutes.`;
+Tips: 1) Cook noodles apart — boiling them in the broth clouds it. 2) Salt last — the seasoning is already salty. 3) Serve at once — noodles drink broth and soften in minutes.`;
 
 const outDir = process.env.OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
